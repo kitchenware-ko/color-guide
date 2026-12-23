@@ -1,0 +1,55 @@
+﻿번호,계열,한글명,영문명,실리콘 패킹 참고 HEX,잠금 날개 참고 HEX
+A1,파스텔,버터,Butter,#FFE59A,#DFAC42
+A2,파스텔,살구,Apricot,#FFCAA0,#E78953
+A3,파스텔,구아바,Guava,#FFAFA1,#E66F69
+A4,파스텔,꽃잎 핑크,Petal,#F5C1D8,#DE7FA6
+A5,파스텔,라일락,Lilac,#D9C4F3,#A885D4
+A6,파스텔,블루벨,Bluebell,#B6C6F9,#7488DD
+A7,파스텔,스카이 블루,Sky,#A4D9F6,#559ED5
+A8,파스텔,민트,Mint,#9FE5D0,#42B89C
+A9,파스텔,피스타치오,Pistachio,#D2E79E,#93B74D
+B1,그린과 블루,세이지,Sage,#BCCAB1,#7A9679
+B2,그린과 블루,말차,Matcha,#BDD486,#769337
+B3,그린과 블루,올리브,Olive,#B4B275,#776C34
+B4,그린과 블루,유칼립투스,Eucalyptus,#9DC1B4,#4A8277
+B5,그린과 블루,제이드,Jade,#76C8A3,#138966
+B6,그린과 블루,포레스트,Forest,#739780,#1E513C
+B7,그린과 블루,라군,Lagoon,#6FCECE,#168D9C
+B8,그린과 블루,피오르 블루,Fjord,#84A9B9,#38677E
+B9,그린과 블루,피콕 그린,Peacock,#619E9C,#115362
+C1,뉴트럴과 브라운,밀크,Milk,#F2EEE3,#D4CDBD
+C2,뉴트럴과 브라운,오트,Oat,#EBD6B4,#C29D70
+C3,뉴트럴과 브라운,그레이지,Greige,#D6CFC5,#9F9489
+C4,뉴트럴과 브라운,허니,Honey,#EDBE6F,#B7741D
+C5,뉴트럴과 브라운,테라코타,Terracotta,#DCA28B,#AE553C
+C6,뉴트럴과 브라운,로즈우드,Rosewood,#CF9F9F,#92505C
+C7,뉴트럴과 브라운,모카,Mocha,#C5A38B,#855B47
+C8,뉴트럴과 브라운,에스프레소,Espresso,#987665,#4D322B
+C9,뉴트럴과 브라운,그래파이트,Graphite,#A4A6AD,#474E57
+D1,선명한 포인트,유자,Yuzu,#FFDA3B,#EDA900
+D2,선명한 포인트,탠저린,Tangerine,#FFA048,#ED6117
+D3,선명한 포인트,토마토,Tomato,#F76D5C,#D93027
+D4,선명한 포인트,라즈베리,Raspberry,#EE76A2,#C32061
+D5,선명한 포인트,체리,Cherry,#C95F75,#821D39
+D6,선명한 포인트,플럼,Plum,#AC7BAB,#6D336B
+D7,선명한 포인트,아이리스,Iris,#9A82F1,#6748CA
+D8,선명한 포인트,코발트,Cobalt,#658FEB,#1A4FBD
+D9,선명한 포인트,미드나이트,Midnight,#63789D,#1B305F
+E1,맑은 물빛,프로스트,Frost,#F4F8FC,#B5C8D8
+E2,맑은 물빛,글레이셔,Glacier,#D1F0FD,#8FC4E4
+E3,맑은 물빛,아이스 아쿠아,Ice Aqua,#C0F5F1,#63C7CF
+E4,맑은 물빛,시 글라스,Sea Glass,#CCF1E4,#7EC5B1
+E5,맑은 물빛,문스톤,Moonstone,#D5DDF8,#94A7D2
+E6,맑은 물빛,위스테리아,Wisteria,#E7DEFA,#B1A1DE
+E7,맑은 물빛,로즈 쿼츠,Rose Quartz,#FCE1EA,#DBA0B6
+E8,맑은 물빛,샴페인,Champagne,#F8EAC7,#D9BF87
+E9,맑은 물빛,스모크,Smoke,#CBD4DD,#798894
+F1,투톤,레몬 · 스카이,Lemon Sky,#FFE275,#568CC2
+F2,투톤,민트 · 피치,Mint Peach,#90E6CF,#E97B5E
+F3,투톤,라일락 · 라임,Lilac Lime,#D0B8FA,#94B842
+F4,투톤,크림 · 파인,Cream Pine,#FFF0C6,#24594F
+F5,투톤,블러시 · 코코아,Blush Cocoa,#F3BBCC,#744538
+F6,투톤,아이스 · 체리,Ice Cherry,#ACD6EF,#992F4A
+F7,투톤,망고 · 틸,Mango Teal,#FFB74C,#146979
+F8,투톤,피오니 · 네이비,Peony Navy,#F49FBA,#263E6C
+F9,투톤,아쿠아 · 바이올렛,Aqua Violet,#8EDBD9,#8455BC
